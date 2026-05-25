@@ -1,0 +1,7 @@
+package baitap_quanlimonhoc;
+
+public class InvalidCreditsException extends Exception{
+    public  InvalidCreditsException(String message) {
+        super(message);
+    }
+}
